@@ -8,7 +8,7 @@ I am a software engineer with around 15 years of experience, specializing in web
 ```js
 {
     name: "Manuel Nehemías Morales López",
-    education: "BA, MBA and MPM",
+    education: "BA, ISTQB - CTFL, MAT",
     searchingFor: "Senior software tester or Junior web developer",
     currentlyLearning: "ReactJS",
     otherSkills: ["Graphic designing", "Project management", "Training"]
@@ -16,9 +16,9 @@ I am a software engineer with around 15 years of experience, specializing in web
 ```
 
 ## Skills
+![Playwright](https://img.shields.io/badge/Playwright-90E59A?style=for-the-badge&logo=Playwright&logoColor=white)
 ![cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e)
 ![Appium](https://img.shields.io/badge/Appium-8A2BE2?style=for-the-badge&logo=appium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-90E59A?style=for-the-badge&logo=Playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -45,4 +45,3 @@ I am a software engineer with around 15 years of experience, specializing in web
 
 ## Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nehemiasml/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/NehemiasML)
